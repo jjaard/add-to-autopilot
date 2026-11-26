@@ -5,6 +5,9 @@ powershell -Command "Install-Script -Name Get-WindowsAutopilotInfo"
 :: Set execution policy via PowerShell to bypass
 powershell -Command "Set-ExecutionPolicy Bypass"
 
+:: Install AutoPilot Script
+Install-Script -Name Get-WindowsAutoPilotInfo
+
 :: Run the script via PowerShell
 powershell -Command "Get-WindowsAutoPilotInfo.ps1 -OutputFile C:\Device-info.csv"
 
